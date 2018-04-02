@@ -1,0 +1,52 @@
+{
+   entities: {
+       auctions: {
+           1: {
+               id: 1,
+               user_id: 1,
+               item_id: 1,
+               starting_bid: 20,
+               buyout: 100,
+               end_time: "January, 31. 8pm"
+           },
+           2: {
+               id: 2,
+               user_id: 1,
+               item_id: 2,
+               starting_bid: 5,
+               buyout: 20,
+               end_time: "January, 31. 8pm"
+           }
+       },
+       items: {
+           id: 1,
+           name: "Kingsblood",
+           quality: 2,
+           level: 84,
+           type: "reagent",
+           image_url: "https://i.pinimg.com/236x/19/f6/32/19f632771f6a4f2d662347e3241d2715--world-of-warcraft-etsy-shop.jpg"
+       },
+       bids: {
+           id: 1,
+           bidder_id: 2,
+           auction_id: 1,
+           amount: 5
+       },
+       users: {
+           id: 2,
+           username: "stormy"
+       }
+   },
+   ui: {
+       loading: true/false
+   },
+   errors: {
+       session: ["Incorrect username or password."]
+   },
+   session: {
+       currentUser: {
+           id: 1,
+           username: "pusheen"
+       }
+   }
+}
