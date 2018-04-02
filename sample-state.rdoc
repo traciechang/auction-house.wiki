@@ -1,5 +1,6 @@
-{
-   entities: {
+
+ {
+    entities: {
        auctions: {
            1: {
                id: 1,
@@ -49,4 +50,5 @@
            username: "pusheen"
        }
    }
-}
+ }
+
